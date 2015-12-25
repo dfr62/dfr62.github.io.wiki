@@ -17,4 +17,5 @@ Altro paragrafo
 
 Una altro paragrafo
 
-Vediamo se voglio creare una pagina in una subdirectory, del tipo [prove/SubPagina](prove/SubPagina)
+Vediamo se voglio creare una pagina in una subdirectory, del tipo **prove/SubPagina**...
+No, non si può fare! Tutte le pagine stanno nella medesima directory. Va bene così, un *wiki* è un *wiki* non un filesystem!
