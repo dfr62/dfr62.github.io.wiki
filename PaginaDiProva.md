@@ -1,4 +1,4 @@
-Eccola qua! Me la sono creata ed Ë tutto molto bello, devo un po' modificare questo awki.cgi perÚ!
+Eccola qua! Me la sono creata ed √® tutto molto bello, devo un po' modificare questo awki.cgi per√≤!
 
 Ora vediamo di creare un'altra pagina con i link normali, eccola la SandBox se va...
 
@@ -13,6 +13,6 @@ Un paragrafo
 
 Altro paragrafo
 
-> Citazione non proprio dotta e cosÏ via
+> Citazione non proprio dotta e cos√¨ via
 
 Una altro paragrafo
