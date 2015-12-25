@@ -6,6 +6,6 @@ Un wiki non è forse la cosa migliore per me che frammento tutto?
 
 Boh...
 
-Per le prova: [Sandbox](Sandbox.md)
+Per le prova: [Sandbox](Sandbox)
 
 
