@@ -16,3 +16,5 @@ Altro paragrafo
 > Citazione non proprio dotta e così via
 
 Una altro paragrafo
+
+Vediamo se voglio creare una pagina in una subdirectory, del tipo [prove/SubPagina](prove/SubPagina)
