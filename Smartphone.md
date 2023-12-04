@@ -4,4 +4,6 @@ Adesso aggiungo questa riga dal PC via Chrome e vedo se e come funzionano le rev
 
 Ok, perfetto, mi fa confrontare le varie modifiche.
 
+Scrivo dal tablet via Chrome. 
+
 
