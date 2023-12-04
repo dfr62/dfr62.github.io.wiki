@@ -2,3 +2,6 @@ Sto provando a scrivere dallo smartphone per capire se si potrebbe fare qualcosa
 
 Adesso aggiungo questa riga dal PC via Chrome e vedo se e come funzionano le revisioni. Let's go!
 
+Ok, perfetto, mi fa confrontare le varie modifiche.
+
+
